@@ -1,0 +1,6 @@
+interface:
+  display_name: "Session Backup"
+  short_description: "Export Codex chat sessions to Markdown and push to GitHub"
+  default_prompt: "Use $session-backup to export all my Codex chat sessions"
+policy:
+  allow_implicit_invocation: true
